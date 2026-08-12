@@ -1,4 +1,13 @@
-# Nexora Intelligence - AI-Powered Business Intelligence Platform
+<p align="center">
+  <img src="assets/logo.svg" alt="Nexora Intelligence Logo" width="160"/>
+</p>
+
+<h1 align="center">Nexora Intelligence - AI-Powered Business Intelligence Platform</h1>
+
+<p align="center">
+  <a href="https://github.com/MOHAMED-EL-HADDIOUI/Nexora-Intelligence"><img src="https://img.shields.io/badge/GitHub-Nexora%20Intelligence-181717?logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/mohamed-el-haddioui-ba8ba8170/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed%20El%20Haddioui-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
 A modern, production-grade Business Intelligence platform that lets non-technical users connect their business data and ask questions in plain language, getting back charts, dashboards, and AI-generated narrative insights.
 
@@ -75,7 +84,7 @@ nexora-intelligence/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/MOHAMED-EL-HADDIOUI/Nexora-Intelligence.git
    cd nexora-intelligence
    ```
 
